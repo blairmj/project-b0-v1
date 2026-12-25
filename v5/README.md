@@ -1,6 +1,6 @@
 # PROJECT B-0 V5 — 문 너머, 다음 방으로
 
-플레이: https://blairmj.github.io/project-b0-chapter1/v5/
+플레이: https://blairmj.github.io/project-b0-v1/v5/
 
 V1의 공개 파일과 저장을 유지하는 독립 버전입니다. 코드와 설문은 `v5/`, 그림·영상은 상위 `assets/`를 재사용합니다. V5의 모든 게임·설정·설문 저장 키는 `project-b0-v5-`로 시작합니다.
 

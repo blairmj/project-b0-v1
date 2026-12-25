@@ -4,7 +4,7 @@
 
 폐쇄된 AI 교육 연구소에서 깨어난 아이가 모르는 것이 많은 AI 로봇 B-0와 함께 길을 찾는 웹게임입니다. 직접 관찰하고, 필요한 도움을 구체적으로 부탁하고, 설명과 실제 결과를 비교하며 탈출합니다.
 
-[게임 플레이](https://blairmj.github.io/project-b0-chapter1/) · [학생 설문](https://blairmj.github.io/project-b0-chapter1/survey.html) · [교사용 분석](https://blairmj.github.io/project-b0-chapter1/analysis.html) · [분석 방법](https://blairmj.github.io/project-b0-chapter1/analysis-methods.html)
+[게임 플레이](https://blairmj.github.io/project-b0-v1/) · [학생 설문](https://blairmj.github.io/project-b0-v1/survey.html) · [교사용 분석](https://blairmj.github.io/project-b0-v1/analysis.html) · [분석 방법](https://blairmj.github.io/project-b0-v1/analysis-methods.html)
 
 ## 1. 게임 개요
 
@@ -134,7 +134,7 @@
 
 ## 6. 플레이 후 설문과 교사용 분석
 
-엔딩의 **모험 돌아보기 · 설문**, 상단 **설문 바로 가기**, 또는 [학생 설문 주소](https://blairmj.github.io/project-b0-chapter1/survey.html)로 접속합니다. 모든 문항은 건너뛸 수 있습니다.
+엔딩의 **모험 돌아보기 · 설문**, 상단 **설문 바로 가기**, 또는 [학생 설문 주소](https://blairmj.github.io/project-b0-v1/survey.html)로 접속합니다. 모든 문항은 건너뛸 수 있습니다.
 
 ### 설문 구성
 
@@ -155,7 +155,7 @@
 
 1. 학생이 마지막 화면에서 JSON 응답 파일을 저장합니다.
 2. 교사가 정한 경로로 파일을 전달합니다. 설문 화면에서 자동 전송하지 않습니다.
-3. [교사용 분석](https://blairmj.github.io/project-b0-chapter1/analysis.html)에서 여러 JSON 파일을 함께 불러옵니다. 파일은 서버에 업로드하지 않습니다.
+3. [교사용 분석](https://blairmj.github.io/project-b0-v1/analysis.html)에서 여러 JSON 파일을 함께 불러옵니다. 파일은 서버에 업로드하지 않습니다.
 4. 설문 버전·학급·플레이 범위를 확인하고, 자기평가·상황 판단·플레이 경험·수행 기록을 나란히 살펴봅니다.
 5. 원자료·요약·서술형 코딩 CSV 또는 응답과 코딩을 포함한 분석 묶음 JSON을 저장합니다.
 
@@ -163,7 +163,7 @@
 
 이 설문은 시범 도구이며 검증된 표준 척도가 아닙니다. 자기평가·상황 판단·재미를 합친 총점은 만들지 않습니다. 시험 횟수나 조작 횟수도 이해도 점수로 곧바로 바꾸지 않습니다. 사후 자료만으로 학습 향상이나 게임의 인과 효과를 주장하지 않습니다.
 
-[분석 방법과 문항표](https://blairmj.github.io/project-b0-chapter1/analysis-methods.html)에 수집 절차, 채점·결측 처리, 서술형 코딩, 해석의 한계와 후속 효과 검증 설계를 정리했습니다.
+[분석 방법과 문항표](https://blairmj.github.io/project-b0-v1/analysis-methods.html)에 수집 절차, 채점·결측 처리, 서술형 코딩, 해석의 한계와 후속 효과 검증 설계를 정리했습니다.
 
 ## 7. 기술 구성과 로컬 실행
 
@@ -224,4 +224,4 @@ node tests/survey-model.cjs
 - 이미지 생성의 프롬프트·참조·출력 기록: `assets/*manifest*.json`.
 - 실습실 영상 제작 기록: [education-recording-manifest-v1.json](assets/education-recording-manifest-v1.json).
 - 디지털 폰트: [NeoDunggeunmo 라이선스](assets/fonts/NeoDunggeunmo-LICENSE.txt).
-- 개발 변경 내역: [커밋 기록](https://github.com/blairmj/project-b0-chapter1/commits/main/).
+- 개발 변경 내역: [커밋 기록](https://github.com/blairmj/project-b0-v1/commits/main/).

@@ -1,6 +1,6 @@
 # PROJECT B-0 V4 — 함께 집으로
 
-V1의 방·물리 퍼즐·공용 그림을 재사용한 독립 버전입니다. 시작 주소는 `https://blairmj.github.io/project-b0-chapter1/v4/`입니다. 공유 그림은 상위 `assets/`에서 읽고, 게임 코드와 저장 키는 V4 내부에 분리합니다.
+V1의 방·물리 퍼즐·공용 그림을 재사용한 독립 버전입니다. 시작 주소는 `https://blairmj.github.io/project-b0-v1/v4/`입니다. 공유 그림은 상위 `assets/`에서 읽고, 게임 코드와 저장 키는 V4 내부에 분리합니다.
 
 ## 이야기와 진행
 

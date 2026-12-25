@@ -1,6 +1,6 @@
 # PROJECT B-0 v3 · B-0에게 지시하기
 
-[v3 게임](https://blairmj.github.io/project-b0-chapter1/v3/) · [기존 v1](https://blairmj.github.io/project-b0-chapter1/)
+[v3 게임](https://blairmj.github.io/project-b0-v1/v3/) · [기존 v1](https://blairmj.github.io/project-b0-v1/)
 
 AI 로봇 B-0에게 적절한 명령을 내려 연구소를 탈출하는 1인칭 퍼즐 어드벤처.
 
